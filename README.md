@@ -1,5 +1,5 @@
-* Nom et prénoms : AGBOKE Eslih Eleazare
+* Nom et prénoms : Dosso ismael et Irie lou 
 * Filière : MIAGE
-* Groupe : 1
-* Identifiant GitHub : eslihethan-A11y
+* Groupe : 1 et 2
+* Identifiant GitHub : DIMS1005
 * 
